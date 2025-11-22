@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Gallery - PetCare</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fafafa;
+            padding: 2rem;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+<h1>Gallery</h1>
+<div class="gallery">
+    <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Pet 1">
+       <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Pet 1">
+       <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Pet 1">
+       <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Pet 1">
+       <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Pet 1">
+</div>
+</body>
+</html>

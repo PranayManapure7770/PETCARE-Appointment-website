@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - PetCare</title>
+    <link rel="stylesheet" th:href="@{/css/login.css}" />
+    <style>
+        /* You can move this to login.css */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            text-align: left;
+        }
+
+        input[type="text"], input[type="password"] {
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .or {
+            margin: 20px 0;
+            font-weight: bold;
+            color: #666;
+        }
+
+        .google-btn img {
+            width: 220px;
+            cursor: pointer;
+        }
+
+        .register-link {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .register-link a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .register-link a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+<div class="login-container">
+    <h2>Login to PetCare</h2>
+
+    <!-- Standard Login Form -->
+    <form th:action="@{/login}" method="post">
+        <label for="username">User ID</label>
+        <input type="text" id="username" name="username" placeholder="Enter User ID" required />
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter Password" required />
+
+        <button type="submit">Login</button>
+    </form>
+
+    <!-- OR Separator -->
+    <div class="or">OR</div>
+
+    <!-- Google Login -->
+    <a class="google-btn" th:href="@{/oauth2/authorization/google}">
+        <img src="https://developers.google.com/identity/images/btn_google_signin_dark_normal_web.png" alt="Sign in with Google">
+    </a>
+
+    <!-- Registration Link -->
+    <div class="register-link">
+        Don't have an account? <a th:href="@{/register}">Register here</a>
+    </div>
+</div>
+</body>
+</html>

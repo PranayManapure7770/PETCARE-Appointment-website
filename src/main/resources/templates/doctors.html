@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>Our Doctors - PetCare</title>
+    <link rel="stylesheet" href="/css/doctors.css" />
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <h1>PetCare</h1>
+        <nav>
+            <ul>
+                <li><a th:href="@{/}">Home</a></li>
+                <li><a th:href="@{/services}">Services</a></li>
+                <li><a th:href="@{/gallery}">Gallery</a></li>
+                <li><a th:href="@{/book}">Book Appointment</a></li>
+                <li><a th:href="@{/login}">Login</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Main Content -->
+<main class="doctors-section">
+    <h2>Our Team</h2>
+    <div class="doctor-cards">
+        <div class="doctor">
+           <img src="https://lh3.googleusercontent.com/p/AF1QipNBOoDH_x9YzmLM1e2qF3Fb2suZ10TKQ0U7UcAB=s1360-w1360-h1020-rw" alt="Dr. Sudhir">
+            <h3>Dr. Sudhir Koche</h3>
+            <p class="role">CEO</p>
+            <p>Awarded dermatologist of our city with 13 years of experience.</p>
+        </div>
+        <div class="doctor">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLdpWxNX5mho0TFbZBCoYkd3uC_jH12rem9g&s" alt="Dr. Pranay">
+            <h3>Dr. Pranay Manapure</h3>
+            <p class="role">CFO</p>
+            <p>Expert in pet behavioral science and emotional wellness.</p>
+        </div>
+        <div class="doctor">
+            <img src="data:image/jpeg;base64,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" alt="Dr. Jonny Baba">
+            <h3>Dr. Jonny sins</h3>
+            <p class="role">CTO</p>
+            <p>Veterinary surgeon with passion for small animal care and diagnostics, and the last option!!</p>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <p>&copy; 2025 PetCare Online. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

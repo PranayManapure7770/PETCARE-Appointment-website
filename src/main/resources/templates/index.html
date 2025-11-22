@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranay's PetCare Center</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" th:href="@{/css/index.css}" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>PetCare Online</h1>
+      <nav>
+        <ul>
+          <li><a th:href="@{/}">Home</a></li>
+          <li><a th:href="@{/about}">About</a></li>
+          <li><a th:href="@{/services}">Services</a></li>
+          <li><a th:href="@{/gallery}">Gallery</a></li>
+          <li><a th:href="@{/doctors}">Our Doctors</a></li>
+          <li><a th:href="@{/login}">Login</a></li>
+          <li><a th:href="@{/logout}">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>Consult a Pet Doctor Anytime, Anywhere!</h2>
+      <p>Access expert veterinary advice at your convenience.</p>
+      <a href="/book" class="btn">Book Now</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-cards">
+        <div class="card">
+          <h3>Online Consultation</h3>
+          <p>Connect with experienced vets via secure video calls.</p>
+        </div>
+        <div class="card">
+          <h3>Pet Health Records</h3>
+          <p>Maintain and access your pet's medical history online.</p>
+        </div>
+        <div class="card">
+          <h3>Emergency Care</h3>
+          <p>Get immediate assistance for urgent pet health issues.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 PetCare Online. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

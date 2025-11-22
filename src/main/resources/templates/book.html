@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Appointment - PetCare</title>
+    <link rel="stylesheet" th:href="@{/css/book.css}" />
+</head>
+<body>
+
+<div class="container">
+    <h2>Book a Vet Appointment</h2>
+
+    <form th:action="@{/saveAppointment}" th:object="${appointment}" method="post">
+
+        <!-- Owner Details -->
+        <fieldset>
+            <legend>Owner Information</legend>
+
+            <label for="ownerName">Full Name:</label>
+            <input type="text" th:field="*{ownerName}" id="ownerName" required /><br/>
+
+            <label for="email">Email:</label>
+            <input type="email" th:field="*{email}" id="email" required /><br/>
+
+            <label for="phone">Phone:</label>
+            <input type="text" th:field="*{phone}" id="phone" required /><br/>
+
+            <label for="address">Address:</label><br/>
+            <textarea th:field="*{address}" id="address" rows="3" required></textarea>
+        </fieldset>
+
+        <!-- Pet Details -->
+        <fieldset>
+            <legend>Pet Information</legend>
+
+            <label for="petName">Pet Name:</label>
+            <input type="text" th:field="*{petName}" id="petName" required /><br/>
+
+            <label for="petType">Pet Type:</label>
+            <select th:field="*{petType}" id="petType" required>
+                <option value="" disabled>-- Select --</option>
+                <option value="Dog">Dog</option>
+                <option value="Cat">Cat</option>
+                <option value="Bird">Bird</option>
+                <option value="Other">Other</option>
+            </select><br/>
+
+            <label for="petBreed">Breed:</label>
+            <input type="text" th:field="*{petBreed}" id="petBreed" /><br/>
+
+            <label for="petAge">Age:</label>
+            <input type="number" th:field="*{petAge}" id="petAge" min="0" required />
+        </fieldset>
+
+        <!-- Appointment Details -->
+        <fieldset>
+            <legend>Appointment Details</legend>
+
+            <label for="appointmentDate">Date:</label>
+            <input type="date" th:field="*{appointmentDate}" id="appointmentDate" required /><br/>
+
+            <label for="appointmentTime">Time:</label>
+            <input type="time" th:field="*{appointmentTime}" id="appointmentTime" required />
+        </fieldset>
+
+        <br/>
+        <button type="submit">Confirm Appointment</button>
+
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Our Services - PetCare</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fafafa;
+            padding: 2rem;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+<h1>Our Services</h1>
+<div class="services">
+    <div class="service-card">
+        <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Pet Grooming" />
+        <h3>Pet Grooming</h3>
+        <p>Professional grooming to keep your pets clean and happy.</p>
+    </div>
+    <div class="service-card">
+        <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Veterinary Care" />
+        <h3>Veterinary Care</h3>
+        <p>Top-notch health checkups and treatments for your pets.</p>
+    </div>
+    <div class="service-card">
+        <img src="https://media.istockphoto.com/id/625510362/photo/vet-examining-a-dog.webp?a=1&b=1&s=612x612&w=0&k=20&c=PBGuOJ5LfHnla4koF6NdCXtjZ-L8l-TzdUSrrfKDJcE=" alt="Pet Boarding" />
+        <h3>Pet Boarding</h3>
+        <p>Safe and loving environment while you’re away.</p>
+    </div>
+</div>
+</body>
+</html>
